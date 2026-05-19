@@ -1,30 +1,44 @@
-
 # 👋 Hi, I'm Aswathy T K  
 
-🎓 MSc in Business Analytics student at Manipal Academy of Higher Education (MAHE)  
-💡 Passionate about turning data into actionable insights using analytics and visualization tools.  
+💼 Data Analyst | Business Analytics Professional | Analytics Trainer  
+
+Passionate about working with data, building dashboards, and turning complex information into meaningful business insights. Skilled in analytics, reporting, visualization, forecasting, and automation using modern data tools and technologies.
 
 ---
 
-### 🔧 Tools & Skills
-- **Programming:** Python, SQL,R
-- **Visualization:** Power BI, Tableau  
-- **Data Handling:** Pandas, Excel, MySQL  
-- **Analytics:** Statistical modeling, Forecasting, Automation  
+## 💡 Skills
+- Data Analysis & Visualization  
+- Dashboard Development & KPI Reporting  
+- Machine Learning & Forecasting  
+- Data Cleaning & Automation  
+- Business Reporting & Insight Generation  
+- Statistical Analysis  
 
 ---
 
-### 💼 Experience
-- **Freelance Projects** – Worked on data cleaning, visualization, and reporting.  
-- **Data Analytics Intern** – Created Power BI dashboards for HR, sales, and telecom data analysis.  
----
+## 💼 Experience
+### Analytics Trainer  
+Training learners on analytics workflows, dashboard building, Excel automation, SQL, Python, Power BI, and real-world business datasets.
 
-### 📫 Connect With Me
-- [LinkedIn](https://www.linkedin.com/in/aswathy-tk-/)
-- 📧 **Email:** aswathytkofficial@email.com  
+### Freelance & Internship Projects
+Worked on HR analytics, customer behavior analysis, telecom analytics, sales dashboards, and reporting solutions using Power BI, SQL, Python, and Excel.
 
 ---
 
-⭐ *“Transforming data into decisions.”*
+## 📌 Featured Work
+- HR Analytics Dashboard  
+- Gold Price Prediction using Machine Learning  
+- Customer Segmentation & Spending Analysis  
+- Marathon Performance Tracking Dashboard  
+- Automated Python Data Cleaning Pipeline  
 
+---
 
+## 📫 Connect With Me
+- 🌐 Portfolio: [aswathykannan35.github.io/portfolio](https://aswathykannan35.github.io/portfolio/)
+- 💼 LinkedIn: [linkedin.com/in/aswathy-tk-](https://www.linkedin.com/in/aswathy-tk-/)
+- 📧 Email: aswathytkofficial@email.com  
+
+---
+
+⭐ *Turning data into meaningful insights and better decisions.*
